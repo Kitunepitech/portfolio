@@ -1,4 +1,14 @@
 /* ========================================
+   STYLES GLOBAUX
+   ======================================== */
+
+/* Défilement fluide vers les ancres */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ========================================
    NAVBAR - Identité visuelle du portfolio
    ======================================== */
 
@@ -145,28 +155,57 @@
 }
 
 /* ===============================
-   SECTION COMPÉTENCES
+   SECTION PARCOURS PROFESSIONNEL
    =============================== */
 
-/* Fond et espacement de la section */
-.competences {
+/* Fond et espacement */
+.parcours {
    background-color: #f1f5f9;
    padding: 80px 0;
 }
 
 /* Titre principal */
-.competences h2 {
+.parcours h2 {
    color: #172554;
    font-size: 2rem;
    font-weight: 700;
    margin-bottom: 40px;
 }
 
-/* Titre des catégories */
-.competences h3 {
+/* Présentation de l'expérience */
+.parcours-intro {
+   color: #334155;
+   font-size: 1.1rem;
+   line-height: 1.7;
+   margin-bottom: 35px;
+}
+
+/* Cartes des responsabilités */
+.parcours .card {
+   border: 1px solid #cbd5e1;
+   border-radius: 15px;
+   box-shadow: 0 4px 12px rgba(23, 37, 84, 0.10);
+}
+
+/* Titres des cartes */
+.parcours .card-title {
    color: #172554;
-   font-size: 1.3rem;
-   margin-bottom: 20px;
+   font-size: 1.2rem;
+   font-weight: 700;
+}
+
+/* Contenu des cartes */
+.parcours .card-text {
+   color: #475569;
+   line-height: 1.6;
+}
+
+/* Conclusion */
+.parcours-conclusion {
+   color: #334155;
+   font-size: 1.1rem;
+   line-height: 1.7;
+   margin-top: 35px;
 }
 
 /* Organisation des badges */
