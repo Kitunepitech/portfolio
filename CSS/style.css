@@ -8,6 +8,18 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Maintien du footer en bas de l'écran */
+body {
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+}
+
+/* Occupation de l'espace disponible */
+main {
+   flex: 1;
+}
+
 /* ========================================
    NAVBAR - Identité visuelle du portfolio
    ======================================== */
@@ -74,7 +86,7 @@ html {
 }
 
 /* =================================
-   SECTION PROJETS - PAGE D'ACCUEIL
+   SECTION ET CATALOGUE DES PROJETS
    ================================= */
 
 /* Fond et espacement de la section */
@@ -84,6 +96,7 @@ html {
 }
 
 /* Titre de la section */
+.projets h1,
 .projets h2 {
    color: #172554;
    font-size: 2rem;
@@ -124,7 +137,7 @@ html {
 }
 
 /* ===============================
-   PAGE PROJET - HIRELOOP
+   PAGES DE DÉTAIL DES PROJETS
    =============================== */
 
 .projet-detail {
